@@ -1,5 +1,5 @@
 export const profile = {
-  name: 'Vishagan K', initials: 'VK', role: 'Aspiring Full Stack Developer',
+  name: 'Vishagan K', initials: 'K', role: 'Aspiring Full Stack Developer',
   email: 'vkvishagan2007@gmail.com',
   linkedin: 'https://linkedin.com/in/vishagan-k-976658430',
   github: '' // TODO: your GitHub profile URL
